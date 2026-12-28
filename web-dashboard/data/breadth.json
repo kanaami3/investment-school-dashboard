@@ -1,12 +1,12 @@
 {
  "JP": {
   "count": 133,
-  "advancers": 76,
-  "decliners": 55,
-  "ad_ratio": 1.3818181818181818,
-  "new_highs_pct": 10.526315789473683,
-  "above_sma50_pct": 65.41353383458647,
-  "golden_cross_pct": 54.88721804511278
+  "advancers": 61,
+  "decliners": 71,
+  "ad_ratio": 0.8591549295774648,
+  "new_highs_pct": 8.270676691729323,
+  "above_sma50_pct": 60.902255639097746,
+  "golden_cross_pct": 54.13533834586466
  },
  "US": {
   "count": 215,
