@@ -1,20 +1,20 @@
 {
  "JP": {
   "count": 133,
-  "advancers": 95,
-  "decliners": 37,
-  "ad_ratio": 2.5675675675675675,
-  "new_highs_pct": 12.030075187969924,
-  "above_sma50_pct": 68.42105263157895,
-  "golden_cross_pct": 53.383458646616546
+  "advancers": 104,
+  "decliners": 29,
+  "ad_ratio": 3.586206896551724,
+  "new_highs_pct": 17.293233082706767,
+  "above_sma50_pct": 73.68421052631578,
+  "golden_cross_pct": 54.13533834586466
  },
  "US": {
   "count": 215,
-  "advancers": 101,
-  "decliners": 112,
-  "ad_ratio": 0.9017857142857143,
-  "new_highs_pct": 10.69767441860465,
-  "above_sma50_pct": 47.906976744186046,
-  "golden_cross_pct": 57.674418604651166
+  "advancers": 92,
+  "decliners": 122,
+  "ad_ratio": 0.7540983606557377,
+  "new_highs_pct": 12.093023255813954,
+  "above_sma50_pct": 48.372093023255815,
+  "golden_cross_pct": 57.20930232558139
  }
 }
